@@ -47,25 +47,25 @@
     <main>
       <!-- ============ ヒーロー ============ -->
       <section class="hero" aria-labelledby="hero-title">
-        <div class="wrap">
-          <p class="hero__eyebrow">学生団体 u&amp;me</p>
+        <div class="wrap hero__copy">
+          <p class="eyebrow gradient-text hero__eyebrow">学生団体 u&amp;me</p>
           <h1 class="hero__title" id="hero-title">
             <span>「行きたいね」を、</span>
             <span>「来れたね」に。</span>
           </h1>
-          <div class="hero__foot">
-            <p class="hero__lead">
-              u&amp;me は、学生のおでかけの「いつ・誰と・どこで・何を・なぜ・どうやって」を、決めるところから支える学生団体です。
-            </p>
-            <a class="button" href="#products">プロダクトを見る <span class="arrow" aria-hidden="true">↓</span></a>
+          <p class="hero__lead">
+            u&amp;me は、学生のおでかけの「いつ・誰と・どこで・何を・なぜ・どうやって」を、決めるところから支える学生団体です。
+          </p>
+          <div class="links">
+            <a class="button" href="#products">プロダクトを見る</a>
+            <a class="more" href="#about">理念を読む</a>
           </div>
         </div>
 
-        <ul class="stage wrap">
-          <li data-reveal>
-            <a class="stage-card tone-yume" href="products/yumelist.html">
-              <span class="stage-card__name">ゆめリス</span>
-              <span class="stage-card__meta">約束を、予定に変える <span class="arrow" aria-hidden="true">→</span></span>
+        <!-- 3つのプロダクトの画面を、横に並べて見せる -->
+        <ul class="lineup wrap wrap--wide" aria-label="プロダクト">
+          <li class="lineup__item tone-yume" data-reveal>
+            <a href="products/yumelist.html">
               <img
                 class="phone"
                 src="assets/img/yume-home.webp"
@@ -74,19 +74,19 @@
                 height="1386"
                 fetchpriority="high"
               />
+              <span class="lineup__name">ゆめリス</span>
+              <span class="lineup__meta">約束を、予定に変える</span>
             </a>
           </li>
-          <li data-reveal>
-            <a class="stage-card tone-furatto" href="products/furatto.html">
-              <span class="stage-card__name">ふらっと</span>
-              <span class="stage-card__meta">空き時間の行き先を決める <span class="arrow" aria-hidden="true">→</span></span>
+          <li class="lineup__item tone-furatto" data-reveal>
+            <a href="products/furatto.html">
               <img class="phone" src="assets/img/furatto-home.webp" alt="ふらっとのホーム画面" width="640" height="1386" />
+              <span class="lineup__name">ふらっと</span>
+              <span class="lineup__meta">空き時間の行き先を決める</span>
             </a>
           </li>
-          <li data-reveal>
-            <a class="stage-card tone-city3d" href="products/city3d.html">
-              <span class="stage-card__name">都市3Dマップ</span>
-              <span class="stage-card__meta">駅の中を立体で案内する <span class="arrow" aria-hidden="true">→</span></span>
+          <li class="lineup__item tone-city3d" data-reveal>
+            <a href="products/city3d.html">
               <img
                 class="phone"
                 src="assets/img/city3d-phone.webp"
@@ -94,19 +94,21 @@
                 width="640"
                 height="1386"
               />
+              <span class="lineup__name">都市3Dマップ</span>
+              <span class="lineup__meta">駅の中を立体で案内する</span>
             </a>
           </li>
         </ul>
       </section>
 
-      <!-- ============ 理念（私たちについて） ============ -->
-      <section class="section wrap" id="about" aria-labelledby="about-title">
-        <div class="about__grid">
-          <div class="section__head" data-reveal>
-            <p class="label">Philosophy</p>
-            <h2 class="about__title" id="about-title">学生のおでかけを、<br />5W1Hで支える。</h2>
-          </div>
-          <div class="prose" data-reveal>
+      <!-- ============ 理念 ============ -->
+      <section class="band band--alt" id="about" aria-labelledby="about-title">
+        <div class="wrap">
+          <header class="section-head" data-reveal>
+            <p class="eyebrow gradient-text">Philosophy</p>
+            <h2 class="section-head__title" id="about-title">学生のおでかけを、<br />5W1Hで支える。</h2>
+          </header>
+          <div class="prose prose--center" data-reveal>
             <p>u&amp;me は、学生のおでかけに必要な「決めること」を、最初から最後まで一貫して支えます。</p>
             <p>
               出かけるまでには、いつ、誰と、どこで、何を、なぜ、どうやって、の6つを決めなければなりません。どれか一つでも決まらないと、予定はそのまま流れてしまいます。
@@ -119,65 +121,67 @@
         </div>
 
         <!-- 5W1H：英語・日本語・説明・担当するプロダクト の順。文章はそのまま書き換えられます -->
-        <ul class="w-list">
+        <ul class="w-list wrap wrap--wide">
           <li class="w-item tone-yume" data-reveal>
             <p class="w-item__en">When</p>
             <h3 class="w-item__jp">いつ</h3>
             <p class="w-item__text">候補の日を出し合って、行く日を決める。</p>
-            <p class="w-item__by">ゆめリス</p>
+            <p class="w-item__tags"><span class="chip tone-yume">ゆめリス</span></p>
           </li>
           <li class="w-item tone-yume" data-reveal>
             <p class="w-item__en">Who</p>
             <h3 class="w-item__jp">誰と</h3>
             <p class="w-item__text">一緒に行きたい相手と、気持ちを共有する。</p>
-            <p class="w-item__by">ゆめリス</p>
+            <p class="w-item__tags"><span class="chip tone-yume">ゆめリス</span></p>
           </li>
           <li class="w-item tone-furatto" data-reveal>
             <p class="w-item__en">Where</p>
             <h3 class="w-item__jp">どこで</h3>
             <p class="w-item__text">その時間に行けるお店や場所を見つける。</p>
-            <p class="w-item__by">ふらっと</p>
+            <p class="w-item__tags"><span class="chip tone-furatto">ふらっと</span></p>
           </li>
           <li class="w-item tone-furatto" data-reveal>
             <p class="w-item__en">What</p>
             <h3 class="w-item__jp">何を</h3>
             <p class="w-item__text">どう過ごすかを、プランとして組み立てる。</p>
-            <p class="w-item__by">ふらっと</p>
+            <p class="w-item__tags"><span class="chip tone-furatto">ふらっと</span></p>
           </li>
           <li class="w-item tone-yume" data-reveal>
             <p class="w-item__en">Why</p>
             <h3 class="w-item__jp">なぜ</h3>
             <p class="w-item__text">夢やお題、その時間だけの特典が、出かける理由になる。</p>
             <p class="w-item__tags">
-              <span class="w-item__by tone-yume">ゆめリス</span>
-              <span class="w-item__by tone-furatto">ふらっと</span>
+              <span class="chip tone-yume">ゆめリス</span>
+              <span class="chip tone-furatto">ふらっと</span>
             </p>
           </li>
           <li class="w-item tone-city3d" data-reveal>
             <p class="w-item__en">How</p>
             <h3 class="w-item__jp">どうやって</h3>
             <p class="w-item__text">駅の中で迷わず、目的地までたどり着く。</p>
-            <p class="w-item__by">都市3Dマップ</p>
+            <p class="w-item__tags"><span class="chip tone-city3d">都市3Dマップ</span></p>
           </li>
         </ul>
       </section>
 
       <!-- ============ プロダクト（中身は assets/js/site-data.js の products） ============ -->
-      <section class="section wrap" id="products" aria-labelledby="products-title">
-        <div class="section__head" data-reveal>
-          <p class="label">Products</p>
-          <h2 class="section__title" id="products-title">いま取り組んでいる、3つのプロダクト。</h2>
-        </div>
-        <ul class="product-list" data-products></ul>
-        <p class="product-list__note">プロダクトは、これからも増えていきます。</p>
+      <section class="band" id="products" aria-labelledby="products-title">
+        <header class="section-head wrap" data-reveal>
+          <p class="eyebrow gradient-text">Products</p>
+          <h2 class="section-head__title" id="products-title">いま取り組んでいる、3つのプロダクト。</h2>
+        </header>
+        <ul class="tiles wrap wrap--wide" data-products></ul>
+        <p class="tiles__note wrap">プロダクトは、これからも増えていきます。</p>
       </section>
 
       <!-- ============ これから ============ -->
-      <section class="vision" id="vision" aria-labelledby="vision-title">
+      <section class="band band--dark" id="vision" aria-labelledby="vision-title">
         <div class="wrap">
-          <p class="label label--light" data-reveal>Next</p>
-          <h2 class="vision__title" id="vision-title" data-reveal>学生団体から、<br />学生へ。社会へ。</h2>
-          <div class="prose vision__text" data-reveal>
+          <header class="section-head" data-reveal>
+            <p class="eyebrow gradient-text">Next</p>
+            <h2 class="vision__title" id="vision-title">学生団体から、<br />学生へ。社会へ。</h2>
+          </header>
+          <div class="prose prose--center vision__text" data-reveal>
             <p>u&amp;me は、法人化を目指しています。</p>
             <p>
               お店や自治体、施設の方々と長く一緒に仕事をするには、責任を持てる組織である必要があるからです。いまはデモを触ってもらい、身近なところで試し、使われ方を確かめている段階です。
@@ -205,19 +209,22 @@
       </section>
 
       <!-- ============ 活動（中身は assets/js/site-data.js の news） ============ -->
-      <section class="section wrap" id="news" aria-labelledby="news-title">
-        <div class="section__head" data-reveal>
-          <p class="label">Activity</p>
-          <h2 class="section__title" id="news-title">これまでの活動。</h2>
+      <section class="band" id="news" aria-labelledby="news-title">
+        <div class="wrap">
+          <header class="section-head" data-reveal>
+            <p class="eyebrow gradient-text">Activity</p>
+            <h2 class="section-head__title" id="news-title">これまでの活動。</h2>
+          </header>
+          <ul class="news" data-news></ul>
         </div>
-        <ul class="news" data-news></ul>
       </section>
 
       <!-- ============ メンバーへ ============ -->
-      <section class="section wrap" aria-label="メンバー">
-        <a class="people-link" href="members.html" data-reveal>
-          つくっている人を見る <span class="arrow" aria-hidden="true">→</span>
-        </a>
+      <section class="band band--tight" aria-labelledby="people-title">
+        <div class="wrap people" data-reveal>
+          <h2 class="people__title" id="people-title">つくっている人。</h2>
+          <a class="more" href="members.html">メンバーを見る</a>
+        </div>
       </section>
     </main>
 

@@ -27,7 +27,9 @@ window.SITE = {
    * プロダクト一覧（トップページの一覧と、各ページ下の「ほかのプロダクト」に出ます）
    * 増やすときは { ... } を1つコピーして下に足し、
    * products/ フォルダに同じ名前のページ（例：products/新しい名前.html）を作ります。
-   *   tone : 'yume'（ピンク）/ 'furatto'（青むらさき）/ 'city3d'（緑）のどれか
+   *   tone  : 'yume'（ピンク）/ 'furatto'（青むらさき）/ 'city3d'（緑）のどれか
+   *   demo  : デモのURL。まだなければ ''（「デモ準備中」と出ます）
+   *   image : 一覧に出すスマホ画面の画像（縦長）。imageAlt はその説明
    */
   products: [
     {
@@ -39,6 +41,9 @@ window.SITE = {
       status: 'デモ公開中',
       page: 'products/yumelist.html',
       tone: 'yume',
+      demo: 'https://1129kurakura.github.io/umelist-demo/',
+      image: 'assets/img/yume-home.webp',
+      imageAlt: 'ゆめリスのホーム画面',
     },
     {
       id: 'furatto',
@@ -49,6 +54,9 @@ window.SITE = {
       status: 'デモ公開中',
       page: 'products/furatto.html',
       tone: 'furatto',
+      demo: 'https://1129kurakura.github.io/furatto-mvp/',
+      image: 'assets/img/furatto-home.webp',
+      imageAlt: 'ふらっとのホーム画面',
     },
     {
       id: 'city3d',
@@ -59,6 +67,9 @@ window.SITE = {
       status: '制作中',
       page: 'products/city3d.html',
       tone: 'city3d',
+      demo: '',
+      image: 'assets/img/city3d-phone.webp',
+      imageAlt: '調布駅の立体構内マップをスマホで表示した画面',
     },
   ],
 
