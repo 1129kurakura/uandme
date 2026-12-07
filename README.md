@@ -107,3 +107,9 @@ cwebp -q 82 元の画像.png -o assets/img/名前.webp
 フォント：Noto Sans JP、Bricolage Grotesque（Google Fonts）
 
 © 2026 u&me
+
+## Google 検索に載せる
+
+- 各ページの `<head>` に、検索とSNS共有のための情報（`canonical`、`og:*`、`twitter:card`）が入っています。ページを増やしたら、ほかのページをまねて同じ行を入れ、`sitemap.xml` にもURLを1行足します。
+- SNSで共有したときの画像は `assets/img/og.png`（1200×630）です。
+- Google Search Console（https://search.google.com/search-console ）で「URL プレフィックス」に `https://1129kurakura.github.io/uandme/` を登録し、確認方法で「HTML タグ」を選ぶと `<meta name="google-site-verification" content="…">` が出ます。それを `index.html` の `<head>` に貼って公開し、確認ボタンを押します。そのあと「サイトマップ」に `sitemap.xml` を送信します。
